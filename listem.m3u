@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Ulusal",KOZA
-http://kozatv.garantisistem.com:1935/kozatv/kozatv2/playlist.m3u8
 #EXTINF:-1 group-title="Yerel",Edirne TV
 https://yayin.edirnetv.com:8088/hls/etvcanliyayin.m3u8
 #EXTINF:-1 group-title="Genel",Teleon TV
@@ -23,3 +21,17 @@ https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playli
 https://livestream.com
 #EXTINF:-1 tvg-id="MNNCommunity.us" group-title="Belgesel",MNN 1 Community
 https://livestream.com
+#EXTINF:-1 tvg-id="CityTV.bg" group-title="Bulgaristan Müzik",City TV
+https://tv.city.bg/play/tshls/citytv/index.m3u8
+#EXTINF:-1 tvg-id="TheVoice.bg" group-title="Bulgaristan Müzik",The Voice TV
+http://31.13.217
+#EXTINF:-1 tvg-id="PlanetaHD.bg" group-title="Bulgaristan Müzik",Planeta HD
+http://84.43.207
+#EXTINF:-1 tvg-id="MMTV.bg" group-title="Bulgaristan Müzik",MM TV
+http://dacast.com
+#EXTINF:-1 tvg-id="BNT3.bg" group-title="Bulgaristan Spor",BNT 3 (Ulusal Spor)
+http://hls127.freeott.top:8080/BG_BNT_3_HD/video.m3u8
+#EXTINF:-1 tvg-id="FilmBoxPlus.bg" group-title="Bulgaristan Film",FilmBox+ One BG
+http://hls127.freeott.top:8080/BG_Filmbox/video.m3u8
+#EXTINF:-1 tvg-id="AXNWhite.bg" group-title="Bulgaristan Film",AXN White BG
+http://hls127.freeott.top:8080/BG_AXN_White/video.m3u8
