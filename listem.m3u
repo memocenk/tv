@@ -1,17 +1,7 @@
-#EXTM3U
-#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Ulusal",TRT 1
-https://yayin-linki-1.m3u8
-#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Haber",TRT Haber
-https://yayin-linki-2.m3u8
-#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Yerel",Koza TV
-https://yayin-linki-3.m3u8
-#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Ulusal",TRT 1
-https://yayin-linki-1.m3u8
-#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Haber",TRT Haber
-https://yayin-linki-2.m3u8
-#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Yerel",Koza TV
-https://yayin-linki-3.m3u8
-#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Genel",90 Plus TV
-https://yayin-linki-4.m3u8
-#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Genel",Afro Türk TV
-https://yayin-linki-5.m3u8
+#EXTINF:
+#EXTINF:-1 tvg-logo="https://cine1-logo-linki.png" group-title="Genel",Cine 1
+https://cine1-yayin-linki.m3u8
+#EXTINF:-1 tvg-logo="https://channel6-logo-linki.png" group-title="Genel",Channel 6
+https://channel6-yayin-linki.m3u8
+#EXTINF:-1 tvg-logo="https://tivi6-logo-linki.png" group-title="Yerel",Tivi6
+https://tivi6-yayin-linki.m3u8
