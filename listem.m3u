@@ -9,3 +9,13 @@ https://streaming.netdirekt.com.tr/35757/teleontv/teleontv_lisansli_canliyayin/c
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
 #EXTINF:-1 tvg-logo="https://teleon-logo-linki.png" group-title="Sinema",Teleon TV
 https://teleon-yayin-linki.m3u8
+#EXTINF:-1 tvg-id="KanalDDrama.tr" group-title="Dizi",Kanal D Drama
+https://amagi.tv
+#EXTINF:-1 tvg-id="KanalD.ro" group-title="Ulusal",Kanal D Romanya
+https://kanald.ro
+#EXTINF:-1 tvg-id="AfroturkTV.tr" group-title="Genel",Afro Türk TV
+https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="SifirTV.tr" group-title="Spor",Sıfır TV
+https://rocketcdn.com
+#EXTINF:-1 tvg-id="MKTV.tr" group-title="Yerel",MK TV (Mavi Karadeniz)
+https://artidijitalmedya.com
