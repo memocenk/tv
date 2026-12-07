@@ -5,3 +5,13 @@ https://yayin-linki-1.m3u8
 https://yayin-linki-2.m3u8
 #EXTINF:-1 tvg-logo="https://ornek.com" group-title="Yerel",Koza TV
 https://yayin-linki-3.m3u8
+#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Ulusal",TRT 1
+https://yayin-linki-1.m3u8
+#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Haber",TRT Haber
+https://yayin-linki-2.m3u8
+#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Yerel",Koza TV
+https://yayin-linki-3.m3u8
+#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Genel",90 Plus TV
+https://yayin-linki-4.m3u8
+#EXTINF:-1 tvg-logo="https://ornek.com" group-title="Genel",Afro Türk TV
+https://yayin-linki-5.m3u8
