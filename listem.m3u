@@ -5,3 +5,5 @@ http://kozatv.garantisistem.com:1935/kozatv/kozatv2/playlist.m3u8
 https://yayin.edirnetv.com:8088/hls/etvcanliyayin.m3u8
 #EXTINF:-1 group-title="Genel",Teleon TV
 https://streaming.netdirekt.com.tr/35757/teleontv/teleontv_lisansli_canliyayin/chunks.m3u8
+#EXTINF:-1 group-title="Ulusal",Cine1
+https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
