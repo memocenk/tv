@@ -1,31 +1,131 @@
 #EXTM3U
-#EXTINF:-1 group-title="Ulusal",Koza TV
-http://kozatv.garantisistem.com:1935/kozatv/kozatv2/playlist.m3u8
-#EXTINF:-1 group-title="Yerel",Edirne TV
-https://yayin.edirnetv.com:8088/hls/etvcanliyayin.m3u8
-#EXTINF:-1 group-title="Genel",Teleon TV
-https://streaming.netdirekt.com.tr/35757/teleontv/teleontv_lisansli_canliyayin/chunks.m3u8
-#EXTINF:-1 group-title="Ulusal",Cine1
+#EXTINF:-1 group-title="Ulusal",1. Now TV
+https://uycyy2.akamaized.net/hls/live/2031214/nowtv/index.m3u8
+#EXTINF:-1 group-title="Spor",2. TRT Spor
+https://tv-trtspor1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Spor",3. Yarıştayız 1
+https://tjktv-live.tjk.org/tjktv.m3u8
+#EXTINF:-1 group-title="Spor",4. Yarıştayız 2
+https://taytv-live.ercdn.net/taytv/taytv.m3u8
+#EXTINF:-1 group-title="Ulusal",5. Koza TV
+https://kozatv-live.ercdn.net/kozatv/kozatv.m3u8
+#EXTINF:-1 group-title="Ulusal",6. Cine1
 https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8
-#EXTINF:-1 group-title="Ulusal",Bi Kanal
-https://live.artidijitalmedya.com/artidijital_bikanal/bikanal/playlist.m3u8
-#EXTINF:-1 group-title="Yerel",Tek Rumeli TV
-https://edge1.socialsmart.tv/tekrumelitv/bant1/playlist.m3u8
-#EXTINF:-1 group-title="Yerel",Ton TV
-https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
-#EXTINF:-1 group-title="Yerel",Rumeli TV
-https://rumelitv-live.ercdn.net/rumelitv/rumelitv.m3u8
-#EXTINF:-1 group-title="Ulusal",Cine 5
-https://cdn-cine5.yayin.com.tr/cine5/cine5/playlist.m3u8
-#EXTINF:-1 group-title="Eğlence",Fortuna TV
+#EXTINF:-1 group-title="Eğlence",7. Fortuna TV
 https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8
-#EXTINF:-1 group-title="Müzik",4Türk Pop TV
-https://divanhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Yerel",Bir TV
-https://live.artidijitalmedya.com/artidijital_birtv/birtv/playlist.m3u8
-#EXTINF:-1 group-title="Genel",Tivi6
-https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-#EXTINF:-1 group-title="Genel",Channel6 TV
+#EXTINF:-1 group-title="Genel",8. Teleon TV
+https://streaming.netdirekt.com.tr/35757/teleontv/teleontv_lisansli_canliyayin/chunks.m3u8
+#EXTINF:-1 group-title="Genel",9. Channel6
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
-#EXTINF:-1 group-title="Belgesel",Yaban TV
-https://59cba4d34b678.streamlock.net/live1/yabantv/playlist.m3u8
+#EXTINF:-1 group-title="Genel",10. Tivi 6
+https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
+#EXTINF:-1 group-title="Yaşam",11. Egemax Pati TV
+https://live.artidijitalmedya.com/artidijital_egemax/egemax/playlist.m3u8
+#EXTINF:-1 group-title="Ulusal",12. Bi Kanal TV
+https://live.artidijitalmedya.com/artidijital_bikanal/bikanal/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",13. Mega TV İskenderun
+https://live.artidijitalmedya.com/artidijital_megatv/megatv/playlist.m3u8
+#EXTINF:-1 group-title="Ulusal",14. Cine5 TV
+https://cdn-cine5.yayin.com.tr/cine5/cine5/playlist.m3u8
+#EXTINF:-1 group-title="Müzik",15. 4 Türk Pop TV
+https://live.artidijitalmedya.com/artidijital_4turkpop/4turkpop/playlist.m3u8
+#EXTINF:-1 group-title="Genel",16. SDM TV
+https://live.artidijitalmedya.com/artidijital_sdmtv/sdmtv/playlist.m3u8
+#EXTINF:-1 group-title="Yaşam",17. Fit Yaşa TV
+https://live.artidijitalmedya.com/artidijital_fityasa/fityasa/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",18. Edirne TV
+https://yayin.edirnetv.com:8088/hls/etvcanliyayin.m3u8
+#EXTINF:-1 group-title="Yerel",19. Ton TV
+https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",20. Bir TV
+https://live.artidijitalmedya.com/artidijital_birtv/birtv/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",21. Metropol TV
+https://live.artidijitalmedya.com/artidijital_metropoltv/metropoltv/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",22. On Medya TV
+https://live.artidijitalmedya.com/artidijital_onmedya/onmedya/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",23. As TV Bursa
+https://astv-live.ercdn.net/astv/astv.m3u8
+#EXTINF:-1 group-title="Yerel",24. DİM TV
+https://live.artidijitalmedya.com/artidijital_dimtv/dimtv/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",25. Karadeniz TV
+https://karadeniztv-live.ercdn.net/karadeniztv/karadeniztv.m3u8
+#EXTINF:-1 group-title="Yerel",26. Nef TV
+https://live.artidijitalmedya.com/artidijital_neftv/neftv/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",27. Deniz TV
+https://live.artidijitalmedya.com/artidijital_deniztv/deniztv/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",28. Esfa TV
+https://live.artidijitalmedya.com/artidijital_esfatv/esfatv/playlist.m3u8
+#EXTINF:-1 group-title="Müzik",29. Ezgi TV
+https://live.euromediacenter.com/ezgitv/index.m3u8
+#EXTINF:-1 group-title="Yerel",30. Bodrum Kent TV
+https://kenttv-live.ercdn.net/kenttv/kenttv.m3u8
+#EXTINF:-1 group-title="Yerel",31. Deniz Postası TV
+https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",32. FRT TV
+https://live.artidijitalmedya.com/artidijital_frttv/frttv/playlist.m3u8
+#EXTINF:-1 group-title="Yerel",33. Rize Türk TV
+https://live.artidijitalmedya.com/artidijital_rizeturk/rizeturk/playlist.m3u8
+#EXTINF:-1 group-title="Genel",34. İsviçre TV
+https://live.artidijitalmedya.com/artidijital_isvicretv/isvicretv/playlist.m3u8
+#EXTINF:-1 group-title="Müzik",35. Can Tempo TV
+https://live.artidijitalmedya.com/artidijital_cantempo/cantempo/playlist.m3u8
+#EXTINF:-1 group-title="Kültür",36. Lugat TV
+https://live.artidijitalmedya.com/artidijital_lugattv/lugattv/playlist.m3u8
+#EXTINF:-1 group-title="Genel",37. Göpsen TV
+https://live.artidijitalmedya.com/artidijital_gopsentv/gopsentv/playlist.m3u8
+#EXTINF:-1 group-title="Genel",38. Su TV
+https://live.artidijitalmedya.com/artidijital_sutv/sutv/playlist.m3u8
+#EXTINF:-1 group-title="Genel",39. Yol TV
+https://yoltv-live.ercdn.net/yoltv/yoltv.m3u8
+#EXTINF:-1 group-title="Eğitim",40. Kişisel Gelişim TV
+https://live.artidijitalmedya.com/artidijital_kisiselgelisim/kisiselgelisim/playlist.m3u8
+#EXTINF:-1 group-title="Genel",41. TV4 TV
+https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
+#EXTINF:-1 group-title="Tarım",42. Çiftçi TV
+https://ciftcitv-live.ercdn.net/ciftcitv/ciftcitv.m3u8
+#EXTINF:-1 group-title="Tarım",43. Köy TV
+https://koytv-live.ercdn.net/koytv/koytv.m3u8
+#EXTINF:-1 group-title="Tarım",44. Agro TV
+https://agrotv.blutv.com/blutv_agrotv/live.m3u8
+#EXTINF:-1 group-title="Tarım",45. Tarım TV
+https://tarimtv-live.ercdn.net/tarimtv/tarimtv.m3u8
+#EXTINF:-1 group-title="Ulusal",46. 360 TV
+https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
+#EXTINF:-1 group-title="Radyo",47. Radyo 1
+https://trt.radyotvonline.net/trt1/playlist.m3u8
+#EXTINF:-1 group-title="Spor",48. Tivibu Spor
+https://tivibuspor-live.ercdn.net/tivibuspor/tivibuspor.m3u8
+#EXTINF:-1 group-title="Spor",49. A Spor TV
+https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8
+#EXTINF:-1 group-title="Spor",50. beIN Spor Haber
+https://beinsportshaber-live.ercdn.net/beinsportshaber/beinsportshaber.m3u8
+#EXTINF:-1 group-title="Spor",51. HT Spor TV
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
+#EXTINF:-1 group-title="Ulusal",52. Kanal B TV
+https://kanalb-live.ercdn.net/kanalb/kanalb.m3u8
+#EXTINF:-1 group-title="Haber",53. İlke TV
+https://ilketv-live.ercdn.net/ilketv/ilketv.m3u8
+#EXTINF:-1 group-title="Yerel",54. Mavi Karadeniz MK TV
+https://mavikaradeniz-live.ercdn.net/mavikaradeniz/mavikaradeniz.m3u8
+#EXTINF:-1 group-title="Haber",55. Ulusal Kanal
+https://ulusalkanal-live.ercdn.net/ulusalkanal/ulusalkanal.m3u8
+#EXTINF:-1 group-title="Haber",56. TYT Türk TV
+https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8
+#EXTINF:-1 group-title="Haber",57. SZC TV
+https://szctv-live.ercdn.net/szctv/szctv.m3u8
+#EXTINF:-1 group-title="Haber",58. Halk TV
+https://halktv-live.ercdn.net/halktv/halktv.m3u8
+#EXTINF:-1 group-title="Haber",59. Tele 1 TV
+https://tele1-live.ercdn.net/tele1/tele1.m3u8
+#EXTINF:-1 group-title="Ekonomi",60. CNBC-e TV
+https://cnbce-live.ercdn.net/cnbce/cnbce.m3u8
+#EXTINF:-1 group-title="Spor",61. TV8,5
+https://tv8-live.ercdn.net/tv8bucuk/tv8bucuk.m3u8
+#EXTINF:-1 group-title="Ulusal",62. TRT 1
+https://tv-trt1.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Belgesel",63. TRT Belgesel
+https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 group-title="Ulusal",64. ATV
+https://trkvz-live.ercdn.net/atvhd/atvhd.m3u8
+#EXTINF:-1 group-title="Belgesel",65. Yaban TV
+https://yabantv-live.ercdn.net/yabantv/yabantv.m3u8
