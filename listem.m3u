@@ -19,3 +19,7 @@ https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 https://rocketcdn.com
 #EXTINF:-1 tvg-id="MKTV.tr" group-title="Yerel",MK TV (Mavi Karadeniz)
 https://artidijitalmedya.com
+#EXTINF:-1 tvg-id="MKTV.tr" group-title="Yerel",MK TV (Kaynak 1 - Artı Dijital)
+https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
+#EXTINF:-1 tvg-id="MKTV2.tr" group-title="Yerel",MK TV (Kaynak 2 - Yedek)
+https://waw1.artiyerelmedya.net/mavikaradeniz/bant1/playlist.m3u8
