@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="Ulusal",Koza TV
+#EXTINF:-1 group-title="Ulusal",KOZA
 http://kozatv.garantisistem.com:1935/kozatv/kozatv2/playlist.m3u8
 #EXTINF:-1 group-title="Yerel",Edirne TV
 https://yayin.edirnetv.com:8088/hls/etvcanliyayin.m3u8
