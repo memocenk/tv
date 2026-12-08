@@ -1,33 +1,10 @@
-EXTM3U
+#EXTINF:
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://afroturktv.com/u/i/afroturk-png.png" group-title="Genel",Afrotürk TV
-https://edge.socialsmart.tvnaturaltv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="TekRumeliTV.tr" tvg-logo="https://imgur.com" group-title="Yerel",Tek Rumeli TV
-https://socialsmart.tv
-#EXTINF:-1 tvg-id="MKTV.tr" group-title="Yerel",MK TV
-https://artidijitalmedya.com
-#EXTINF:-1 tvg-id="CityTV.bg" group-title="Müzik",City TV
-https://city.bg
-#EXTINF:-1 tvg-id="BNT3.bg" group-title="Spor",BNT 3
-http://freeott.top
-#EXTINF:-1 tvg-id="FilmBoxPlus.bg" group-title="Film",FilmBox+ One BG
-http://freeott.top
-#EXTINF:-1 tvg-id="AXNWhite.bg" group-title="Film",AXN White
-http://freeott.top
+https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="BursaTV.tr" group-title="Yerel",Bursa TV
-https://yayin.com.tr
-#EXTINF:-1 tvg-id="EgeTV.tr" group-title="Yerel",Ege TV
-https://waw1.artiyerelmedya.net/egetv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="KanalEge.tr" group-title="Yerel",Kanal Ege
-https://streamlock.net
+https://cdn-bursatv.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 #EXTINF:-1 tvg-id="DRTDenizli.tr" group-title="Yerel",DRT Denizli
-http://taksimbilisim.com
-#EXTINF:-1 tvg-id="TVDen.tr" group-title="Yerel",TV Den
-http://canli.tvden.com.tr/hls/live.m3u8
-#EXTINF:-1 tvg-id="Kanal43.tr" group-title="Yerel",Kanal 43
-http://canlitv.com
-#EXTINF:-1 tvg-id="ARTTVAmasya.tr" group-title="Yerel",ART Amasya
-http://tvcdn.net
-#EXTINF:-1 tvg-id="BalikesirKentTV.tr" group-title="Yerel",Balıkesir Kent TV (Ana Yayın)
-https://ams.tvizlehd.com/live/kenttv/chunks.m3u8
-#EXTINF:-1 tvg-id="BalikesirKentTV.tr" group-title="Yerel",Balıkesir Kent TV (Yedek)
-http://stream2.taksimbilisim.com:1935/kenttv/smil:kenttv.smil/playlist.m3u8
+http://stream2.taksimbilisim.com:1935/drt/smil:drt.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="EgeTV.tr" group-title="Yerel",Ege TV (Alternatif)
+http://stream2.taksimbilisim.com:1935/egetv/smil:egetv.smil/playlist.m3u8
+
