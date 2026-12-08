@@ -1,33 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AfroturkTV.tr" group-title="Genel",Afro Türk TV
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="MKTV.tr" group-title="Yerel",MK TV (Kaynak 1 - Artı Dijital)
-https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-#EXTINF:-1 tvg-id="CityTV.bg" group-title="Bulgaristan Müzik",City TV
-https://tv.city.bg/play/tshls/citytv/index.m3u8
-#EXTINF:-1 tvg-id="TheVoice.bg" group-title="Bulgaristan Müzik",The Voice TV
-http://31.13.217
-#EXTINF:-1 tvg-id="PlanetaHD.bg" group-title="Bulgaristan Müzik",Planeta HD
-http://84.43.207
-#EXTINF:-1 tvg-id="MMTV.bg" group-title="Bulgaristan Müzik",MM TV
-http://dacast.com
-#EXTINF:-1 tvg-id="BNT3.bg" group-title="Bulgaristan Spor",BNT 3 (Ulusal Spor)
-http://hls127.freeott.top:8080/BG_BNT_3_HD/video.m3u8
-#EXTINF:-1 tvg-id="FilmBoxPlus.bg" group-title="Bulgaristan Film",FilmBox+ One BG
-http://hls127.freeott.top:8080/BG_Filmbox/video.m3u8
-#EXTINF:-1 tvg-id="AXNWhite.bg" group-title="Bulgaristan Film",AXN White BG
-http://hls127.freeott.top:8080/BG_AXN_White/video.m3u8
-#EXTINF:-1,Rumeli TV
-https://rumelitv-live.ercdn.net/rumelitv/rumelitv.m3u8
-#EXTINF:-1,Tek Rumeli TV
-https://edge1.socialsmart.tv/tekrumelitv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="TekRumeliTV.tr" tvg-logo="https://i.imgur.com/skeNzbc.png" group-title="Yerel",Tek Rumeli TV (Ana Yayın)
-https://edge1.socialsmart.tv/tekrumelitv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 1)
-http://yayin3.canlitv.com:1935/canlitv/tekrumelitv/playlist.m3u8
-#EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 2)
-http://yayin3.canlitv.com:1935/live/tekrumelitv/playlist.m3u8
-#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://afroturktv.com" group-title="Genel",Afrotürk TV
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://afroturktv.com/u/i/afroturk-png.png" group-title="Genel",Afrotürk TV
+#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://githubusercontent.com" group-title="Genel",Afrotürk TV
 https://socialsmart.tv
+#EXTINF:-1 tvg-id="MKTV.tr" group-title="Yerel",MK TV
+https://artidijitalmedya.com
+#EXTINF:-1 tvg-id="CityTV.bg" group-title="Müzik",City TV
+https://city.bg
+#EXTINF:-1 tvg-id="BNT3.bg" group-title="Spor",BNT 3
+http://freeott.top
+#EXTINF:-1 tvg-id="FilmBoxPlus.bg" group-title="Film",FilmBox+ One BG
+http://freeott.top
+#EXTINF:-1 tvg-id="AXNWhite.bg" group-title="Film",AXN White
+http://freeott.top
+#EXTINF:-1 tvg-id="TekRumeliTV.tr" tvg-logo="https://imgur.com" group-title="Yerel",Tek Rumeli TV (Ana Yayın)
+https://socialsmart.tv
+#EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 1)
+http://canlitv.com
+#EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 2)
+http://canlitv.com
