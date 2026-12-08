@@ -1,4 +1,4 @@
-#EXTM3U
+EXTM3U
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://afroturktv.com/u/i/afroturk-png.png" group-title="Genel",Afrotürk TV
 https://edge.socialsmart.tvnaturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="TekRumeliTV.tr" tvg-logo="https://imgur.com" group-title="Yerel",Tek Rumeli TV
@@ -27,3 +27,7 @@ http://canli.tvden.com.tr/hls/live.m3u8
 http://canlitv.com
 #EXTINF:-1 tvg-id="ARTTVAmasya.tr" group-title="Yerel",ART Amasya
 http://tvcdn.net
+#EXTINF:-1 tvg-id="BalikesirKentTV.tr" group-title="Yerel",Balıkesir Kent TV (Ana Yayın)
+https://ams.tvizlehd.com/live/kenttv/chunks.m3u8
+#EXTINF:-1 tvg-id="BalikesirKentTV.tr" group-title="Yerel",Balıkesir Kent TV (Yedek)
+http://stream2.taksimbilisim.com:1935/kenttv/smil:kenttv.smil/playlist.m3u8
