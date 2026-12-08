@@ -17,8 +17,13 @@ http://hls127.freeott.top:8080/BG_BNT_3_HD/video.m3u8
 http://hls127.freeott.top:8080/BG_Filmbox/video.m3u8
 #EXTINF:-1 tvg-id="AXNWhite.bg" group-title="Bulgaristan Film",AXN White BG
 http://hls127.freeott.top:8080/BG_AXN_White/video.m3u8
-#EXTM3U
 #EXTINF:-1,Rumeli TV
 https://rumelitv-live.ercdn.net/rumelitv/rumelitv.m3u8
 #EXTINF:-1,Tek Rumeli TV
 https://edge1.socialsmart.tv/tekrumelitv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="TekRumeliTV.tr" tvg-logo="https://i.imgur.com/skeNzbc.png" group-title="Yerel",Tek Rumeli TV (Ana Yayın)
+https://edge1.socialsmart.tv/tekrumelitv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 1)
+http://yayin3.canlitv.com:1935/canlitv/tekrumelitv/playlist.m3u8
+#EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 2)
+http://yayin3.canlitv.com:1935/live/tekrumelitv/playlist.m3u8
