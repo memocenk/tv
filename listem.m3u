@@ -1,6 +1,6 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://afroturktv.com/u/i/afroturk-png.png" group-title="Genel",Afrotürk TV
-https://socialsmart.tvnaturaltv/bant1/playlist.m3u8
+https:edge.//socialsmart.tvnaturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="TekRumeliTV.tr" tvg-logo="https://imgur.com" group-title="Yerel",Tek Rumeli TV
 https://socialsmart.tv
 #EXTINF:-1 tvg-id="MKTV.tr" group-title="Yerel",MK TV
