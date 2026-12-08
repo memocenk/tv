@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://githubusercontent.com" group-title="Genel",Afrotürk TV
-https://socialsmart.tv
 #EXTINF:-1 tvg-id="MKTV.tr" group-title="Yerel",MK TV
 https://artidijitalmedya.com
 #EXTINF:-1 tvg-id="CityTV.bg" group-title="Müzik",City TV
@@ -11,9 +9,4 @@ http://freeott.top
 http://freeott.top
 #EXTINF:-1 tvg-id="AXNWhite.bg" group-title="Film",AXN White
 http://freeott.top
-#EXTINF:-1 tvg-id="TekRumeliTV.tr" tvg-logo="https://imgur.com" group-title="Yerel",Tek Rumeli TV (Ana Yayın)
-https://socialsmart.tv
-#EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 1)
-http://canlitv.com
-#EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 2)
-http://canlitv.com
+
