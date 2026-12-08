@@ -13,3 +13,17 @@ http://freeott.top
 http://freeott.top
 #EXTINF:-1 tvg-id="AXNWhite.bg" group-title="Film",AXN White
 http://freeott.top
+#EXTINF:-1 tvg-id="BursaTV.tr" group-title="Yerel",Bursa TV
+https://yayin.com.tr
+#EXTINF:-1 tvg-id="EgeTV.tr" group-title="Yerel",Ege TV
+https://waw1.artiyerelmedya.net/egetv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="KanalEge.tr" group-title="Yerel",Kanal Ege
+https://streamlock.net
+#EXTINF:-1 tvg-id="DRTDenizli.tr" group-title="Yerel",DRT Denizli
+http://taksimbilisim.com
+#EXTINF:-1 tvg-id="TVDen.tr" group-title="Yerel",TV Den
+http://canli.tvden.com.tr/hls/live.m3u8
+#EXTINF:-1 tvg-id="Kanal43.tr" group-title="Yerel",Kanal 43
+http://canlitv.com
+#EXTINF:-1 tvg-id="ARTTVAmasya.tr" group-title="Yerel",ART Amasya
+http://tvcdn.net
