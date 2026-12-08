@@ -7,4 +7,6 @@ https://cdn-bursatv.yayin.com.tr/bursatv/bursatv/playlist.m3u8
 http://stream2.taksimbilisim.com:1935/drt/smil:drt.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="EgeTV.tr" group-title="Yerel",Ege TV (Alternatif)
 http://stream2.taksimbilisim.com:1935/egetv/smil:egetv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVDen.tr" tvg-logo="https://tvden.com.tr" group-title="Yerel",TV Den
+http://tvden.com.tr
 
