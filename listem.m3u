@@ -27,3 +27,5 @@ https://edge1.socialsmart.tv/tekrumelitv/bant1/playlist.m3u8
 http://yayin3.canlitv.com:1935/canlitv/tekrumelitv/playlist.m3u8
 #EXTINF:-1 tvg-id="TekRumeliTV.tr" group-title="Yerel",Tek Rumeli TV (Yedek 2)
 http://yayin3.canlitv.com:1935/live/tekrumelitv/playlist.m3u8
+#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://afroturktv.com" group-title="Genel",Afrotürk TV
+https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
