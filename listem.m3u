@@ -29,3 +29,5 @@ http://yayin3.canlitv.com:1935/canlitv/tekrumelitv/playlist.m3u8
 http://yayin3.canlitv.com:1935/live/tekrumelitv/playlist.m3u8
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://afroturktv.com" group-title="Genel",Afrotürk TV
 https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://afroturktv.com/u/i/afroturk-png.png" group-title="Genel",Afrotürk TV
+https://socialsmart.tv
